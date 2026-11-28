@@ -34,7 +34,10 @@ em qualquer aparelho (PC, Mac, nuvem). Ele é a "memória" que viaja junto com o
 <!-- Entrada mais recente no topo. Formato: AAAA-MM-DD — feito / pendente -->
 - 2026-11-28 — Feito: instaladas as 11 skills `replica-*`; criado
   `iniciar-remote-control.bat` (reabre o Remote Control quando cai); criado este CLAUDE.md.
-  Decisão: arquivos sincronizam pelo **OneDrive** (Área de Trabalho e Documentos já estão nele),
-  não pelo Google Drive. Pastas de trabalho: `Ads SITIO` e `MKT DIGITAL` (Área de Trabalho).
-  Pendente: instalar OneDrive no Mac e marcar as pastas como "Sempre manter neste dispositivo";
-  criar CLAUDE.md em `Ads SITIO` e `MKT DIGITAL` e preencher.
+  Decisão: arquivos sincronizam pelo **OneDrive pessoal** (`C:\Users\Cleo\OneDrive`).
+  NUNCA mexer no OneDrive do Senado (`OneDrive - Senado Federal`) nem na pasta SENADO.
+  Pastas de trabalho fixadas no PC e com CLAUDE.md criado: AGENCIA MARKETING DIGITAL,
+  CONSULTOR DE INVESTIMENTOS, FL, LEILÃO, claude-skills, Área de Trabalho\Ads SITIO,
+  Área de Trabalho\MKT DIGITAL. Mac já enxerga as pastas pelo OneDrive.
+  Pendente: no Mac, "Sempre Manter neste Dispositivo" nessas pastas; preencher
+  "Sobre este trabalho" de cada CLAUDE.md na primeira sessão em cada pasta.
