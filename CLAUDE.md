@@ -34,5 +34,7 @@ em qualquer aparelho (PC, Mac, nuvem). Ele é a "memória" que viaja junto com o
 <!-- Entrada mais recente no topo. Formato: AAAA-MM-DD — feito / pendente -->
 - 2026-11-28 — Feito: instaladas as 11 skills `replica-*`; criado
   `iniciar-remote-control.bat` (reabre o Remote Control quando cai); criado este CLAUDE.md.
-  Pendente: instalar Google Drive para Desktop no PC e no Mac e mover as pastas de
-  trabalho para dentro dele; copiar o modelo `CLAUDE.modelo.md` para as outras pastas.
+  Decisão: arquivos sincronizam pelo **OneDrive** (Área de Trabalho e Documentos já estão nele),
+  não pelo Google Drive. Pastas de trabalho: `Ads SITIO` e `MKT DIGITAL` (Área de Trabalho).
+  Pendente: instalar OneDrive no Mac e marcar as pastas como "Sempre manter neste dispositivo";
+  criar CLAUDE.md em `Ads SITIO` e `MKT DIGITAL` e preencher.
